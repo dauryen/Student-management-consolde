@@ -8,7 +8,7 @@ public class StudentDAO {
 
     String url = "jdbc:postgresql://localhost:5432/student_db";
     String username = "postgres";
-    String password = "admin123";
+    String password = "";
 
     // ADD STUDENT
     public boolean addStudent(String name, int age, String email) {
